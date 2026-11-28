@@ -195,7 +195,7 @@ class Catalog:
                         continue
                     i = different[0]
                     a,b = candidate[i],k[i]
-                    # Одна вставка/пропуск/замена или перестановка; не исправляем
+                    # Одна вставка, пропуск или замена; не исправляем
                     # цифры школ, номера и реальные альтернативные названия.
                     if any(c.isdigit() for c in a+b) or abs(len(a)-len(b))>1:
                         continue
