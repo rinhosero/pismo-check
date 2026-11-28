@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Корректум — проверка писем</title><link rel="stylesheet" href="/style.css"></head><body>
+<header><a class="brand" href="#home"><i>✓</i>Коррек<span>тум</span></a><nav><a href="#home">Главная</a><a href="#upload">Проверка</a><a href="#history">История</a></nav><button id="profile">Профиль</button></header>
+<dialog id="account"><h2>Локальный профиль</h2><p>История проверок доступна до обновления страницы.</p><form method="dialog"><button>Закрыть</button></form></dialog>
+<main>
+<section id="home"><small>Ваш помощник для деловой переписки</small><h1>Письма, которым можно доверять</h1><p>Проверяйте грамотность и реквизиты деловых писем перед отправкой.</p>
+<div class="dashboard"><article class="hero"><div class="seal" aria-hidden="true">✓</div><small>Умная проверка текста</small><h2>Письма, которым<br> можно доверять.</h2><p>Проверьте орфографию, имена и названия в письме.</p><a class="action coral" href="#upload">Проверить письмо →</a></article>
+<div class="stats"><article><label>Ваша активность</label><strong id="total">0</strong><p>Проверено документов</p></article><article><h3>Последний документ</h3><div class="doc"><b>DOC</b><div id="last">Проверок пока нет</div></div></article></div></div><h2>Всё необходимое — в одном месте</h2><a href="#upload">Проверка документа</a> · <a href="#history">История проверок</a></section>
+<section id="upload" hidden><small>Новая проверка</small><h1>Проверим ваше письмо</h1><p>Добавьте документ — сервис подготовит понятный отчёт с рекомендациями.</p>
+<article class="uploader"><h3>Загрузите документ</h3><p>Поддерживаем DOCX, PDF и TXT. Размер файла — до 8 МБ. PDF должен содержать текстовый слой.</p><div id="drop"><i>↑</i><h2>Перетащите файл в эту область</h2><p>или выберите его на устройстве</p><label class="action picker">Выбрать файл<input id="file" type="file" accept=".docx,.pdf,.txt"></label></div>
+<div class="row"><div class="doc"><b id="filetype">Файл</b><div id="status" role="status">Документ не выбран</div></div><button id="start" class="coral" disabled>Начать проверку →</button></div><button id="demo" class="link">Проверить пример</button></article></section>
+<section id="result" hidden>
+  <small>Анализ завершён</small>
+  <h1>Результат проверки</h1>
+  <p>Проверьте выделенные фрагменты и скачайте исправленную копию.</p>
+  <article class="banner">
+    <div id="ring">100%</div>
+    <div><h3 id="filename"></h3><div id="summary"></div></div>
+  </article>
+  <div class="results result-layout">
+    <div>
+      <article class="document-preview">
+        <h2>Предпросмотр документа</h2>
+        <ul class="error-legend" aria-label="Классы ошибок">
+          <li class="tone-spelling">Орфография</li>
+          <li class="tone-grammar">Грамматика и пунктуация</li>
+          <li class="tone-person">ФИО</li>
+          <li class="tone-organization">Организации</li>
+          <li class="tone-place">Топонимы</li>
+          <li class="tone-role">Должности</li>
+          <li class="tone-style">Стиль</li>
+        </ul>
+        <div class="preview-frame">
+          <div class="preview-toolbar"><span>С учётом выбранных изменений</span><span id="preview-count" aria-live="polite"></span></div>
+          <div id="paper-scroll" tabindex="0" aria-label="Текст документа">
+            <div id="document-paper"></div>
+          </div>
+        </div>
+        <p class="preview-note">Текстовый предпросмотр. Вёрстка DOCX может отличаться. Нажмите на выделенный фрагмент, чтобы изменить замену.</p>
+      </article>
+      <p class="original-note">Исходный документ сохранится без изменений.</p>
+    </div>
+    <aside>
+      <article id="corrections">
+        <h2 id="download-title">Исправленная копия</h2>
+        <dl class="result-counts">
+          <div><dt>Найдено ошибок</dt><dd id="error-count">0</dd></div>
+          <div><dt>Выбрано исправлений</dt><dd id="chosen-count">0 из 0</dd></div>
+        </dl>
+        <p id="selection-note"></p>
+        <button id="select-all" class="light">Выбрать все изменения</button>
+        <button id="corrected" disabled>Скачать исправленную копию</button>
+        <p id="correction-note"></p>
+        <p id="manual-note" hidden></p>
+        <p id="correction-status" role="status"></p>
+      </article>
+      <a class="new-check" href="#upload">Новая проверка</a>
+    </aside>
+  </div>
+  <p id="preview-conflicts" role="status" hidden></p>
+  <p id="warnings" role="status"></p>
+</section>
+<section id="history" hidden><small>Локальный профиль</small><h1>История проверок</h1><p>Документы, проверенные за этот сеанс.</p><article id="records"></article></section>
+<footer>Корректум · Проверка деловой переписки</footer></main><section id="issue-popover" role="dialog" aria-label="Исправление фрагмента" hidden></section><script src="/ui.js"></script></body></html>

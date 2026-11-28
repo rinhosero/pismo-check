@@ -1,0 +1,3716 @@
+{
+  "ФИО": [
+    {
+      "name": "Ветрин Артём Олегович",
+      "aliases": [
+        "А.О. Ветрин"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Заместитель директора"
+      ],
+      "department": "Департамент экономического развития Югры"
+    },
+    {
+      "name": "Ветрина Ирина Павловна",
+      "aliases": [
+        "И.П. Ветрина"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Начальник управления"
+      ],
+      "department": "Департамент недропользования и природных ресурсов Югры"
+    },
+    {
+      "name": "Колосов Денис Игоревич",
+      "aliases": [
+        "Д.И. Колосов"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Главный специалист"
+      ],
+      "department": "Департамент информационных технологий и цифрового развития Югры"
+    },
+    {
+      "name": "Мельникова Марина Андреевна",
+      "aliases": [
+        "М.А. Мельникова"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Консультант"
+      ],
+      "department": "Департамент образования и науки Югры"
+    },
+    {
+      "name": "Тарасевич Глеб Матвеевич",
+      "aliases": [
+        "Г.М. Тарасевич"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Директор департамента"
+      ],
+      "department": "Департамент социального развития Югры"
+    },
+    {
+      "name": "Новикова Светлана Борисовна",
+      "aliases": [
+        "С.Б. Новикова"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Заместитель директора"
+      ],
+      "department": "Гостехнадзор Югры"
+    },
+    {
+      "name": "Петрушин Юрий Валерьевич",
+      "aliases": [
+        "Ю.В. Петрушин"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Начальник управления"
+      ],
+      "department": "Администрация Губернатора Югры"
+    },
+    {
+      "name": "Воронцова Екатерина Сергеевна",
+      "aliases": [
+        "Е.С. Воронцова"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Главный специалист"
+      ],
+      "department": "Департамент промышленности Югры"
+    },
+    {
+      "name": "Лисицына Вера Анатольевна",
+      "aliases": [
+        "В.А. Лисицына"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Консультант"
+      ],
+      "department": "Департамент экономического развития Югры"
+    },
+    {
+      "name": "Озерская Елена Вадимовна",
+      "aliases": [
+        "Е.В. Озерская"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Директор департамента"
+      ],
+      "department": "Департамент недропользования и природных ресурсов Югры"
+    },
+    {
+      "name": "Заречинский Виктор Станиславович",
+      "aliases": [
+        "В.С. Заречинский"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Заместитель директора"
+      ],
+      "department": "Департамент информационных технологий и цифрового развития Югры"
+    },
+    {
+      "name": "Чернявский Константин Аркадьевич",
+      "aliases": [
+        "К.А. Чернявский"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Начальник управления"
+      ],
+      "department": "Департамент образования и науки Югры"
+    },
+    {
+      "name": "Бережной Семён Афанасьевич",
+      "aliases": [
+        "С.А. Бережной"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Главный специалист"
+      ],
+      "department": "Департамент социального развития Югры"
+    },
+    {
+      "name": "Сединых Павел Дмитриевич",
+      "aliases": [
+        "П.Д. Сединых"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Консультант"
+      ],
+      "department": "Гостехнадзор Югры"
+    },
+    {
+      "name": "Дубовенко Алла Григорьевна",
+      "aliases": [
+        "А.Г. Дубовенко"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Директор департамента"
+      ],
+      "department": "Администрация Губернатора Югры"
+    },
+    {
+      "name": "Дубовенко Руслан Тарасович",
+      "aliases": [
+        "Р.Т. Дубовенко"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Заместитель директора"
+      ],
+      "department": "Департамент промышленности Югры"
+    },
+    {
+      "name": "Сорока Тарас Петрович",
+      "aliases": [
+        "Т.П. Сорока"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Начальник управления"
+      ],
+      "department": "Департамент экономического развития Югры"
+    },
+    {
+      "name": "Гайдук Ольга Викторовна",
+      "aliases": [
+        "О.В. Гайдук"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Главный специалист"
+      ],
+      "department": "Департамент недропользования и природных ресурсов Югры"
+    },
+    {
+      "name": "Гайдук Роман Львович",
+      "aliases": [
+        "Р.Л. Гайдук"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Консультант"
+      ],
+      "department": "Департамент информационных технологий и цифрового развития Югры"
+    },
+    {
+      "name": "Мартынюк Любовь Степановна",
+      "aliases": [
+        "Л.С. Мартынюк"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Директор департамента"
+      ],
+      "department": "Департамент образования и науки Югры"
+    },
+    {
+      "name": "Мартынюк Ярослав Олегович",
+      "aliases": [
+        "Я.О. Мартынюк"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Заместитель директора"
+      ],
+      "department": "Департамент социального развития Югры"
+    },
+    {
+      "name": "Шульц Денис Рудольфович",
+      "aliases": [
+        "Д.Р. Шульц"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Начальник управления"
+      ],
+      "department": "Гостехнадзор Югры"
+    },
+    {
+      "name": "Вейс Анна Эдуардовна",
+      "aliases": [
+        "А.Э. Вейс"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Главный специалист"
+      ],
+      "department": "Администрация Губернатора Югры"
+    },
+    {
+      "name": "Лобачёв Фёдор Артёмович",
+      "aliases": [
+        "Ф.А. Лобачёв"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Консультант"
+      ],
+      "department": "Департамент промышленности Югры"
+    },
+    {
+      "name": "Рубцова Алёна Михайловна",
+      "aliases": [
+        "А.М. Рубцова"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Директор департамента"
+      ],
+      "department": "Департамент экономического развития Югры"
+    },
+    {
+      "name": "Ковалёва-Седых Юлия Ивановна",
+      "aliases": [
+        "Ю.И. Ковалёва-Седых"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Заместитель директора"
+      ],
+      "department": "Департамент недропользования и природных ресурсов Югры"
+    },
+    {
+      "name": "Нагорный-Рябов Алексей Георгиевич",
+      "aliases": [
+        "А.Г. Нагорный-Рябов"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Начальник управления"
+      ],
+      "department": "Департамент информационных технологий и цифрового развития Югры"
+    },
+    {
+      "name": "Хазиахметов Рамиль Рашидович",
+      "aliases": [
+        "Р.Р. Хазиахметов"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Главный специалист"
+      ],
+      "department": "Департамент образования и науки Югры"
+    },
+    {
+      "name": "Салимгареева Гульнара Ринатовна",
+      "aliases": [
+        "Г.Р. Салимгареева"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Консультант"
+      ],
+      "department": "Департамент социального развития Югры"
+    },
+    {
+      "name": "Ярсомов Георгий Васильевич",
+      "aliases": [
+        "Г.В. Ярсомов"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Директор департамента"
+      ],
+      "department": "Гостехнадзор Югры"
+    },
+    {
+      "name": "Ярсомова Надежда Петровна",
+      "aliases": [
+        "Н.П. Ярсомова"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Заместитель директора"
+      ],
+      "department": "Администрация Губернатора Югры"
+    },
+    {
+      "name": "Цыбульский Игорь Янович",
+      "aliases": [
+        "И.Я. Цыбульский"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Начальник управления"
+      ],
+      "department": "Департамент промышленности Югры"
+    },
+    {
+      "name": "Щербинина Валентина Артуровна",
+      "aliases": [
+        "В.А. Щербинина"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Главный специалист"
+      ],
+      "department": "Департамент экономического развития Югры"
+    },
+    {
+      "name": "Громов Антон Сергеевич",
+      "aliases": [
+        "А.С. Громов"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Консультант"
+      ],
+      "department": "Департамент недропользования и природных ресурсов Югры"
+    },
+    {
+      "name": "Хромов Антон Сергеевич",
+      "aliases": [
+        "А.С. Хромов"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Директор департамента"
+      ],
+      "department": "Департамент информационных технологий и цифрового развития Югры"
+    },
+    {
+      "name": "Кузин Максим Эдуардович",
+      "aliases": [
+        "М.Э. Кузин"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Заместитель директора"
+      ],
+      "department": "Департамент образования и науки Югры"
+    },
+    {
+      "name": "Кузьмин Максим Эдуардович",
+      "aliases": [
+        "М.Э. Кузьмин"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Начальник управления"
+      ],
+      "department": "Департамент социального развития Югры"
+    },
+    {
+      "name": "Кравцов Алексей Иванович",
+      "aliases": [
+        "А.И. Кравцов"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Главный специалист"
+      ],
+      "department": "Гостехнадзор Югры"
+    },
+    {
+      "name": "Кравцов Борис Иванович",
+      "aliases": [
+        "Б.И. Кравцов"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Консультант"
+      ],
+      "department": "Администрация Губернатора Югры"
+    },
+    {
+      "name": "Кравцов Анатолий Игоревич",
+      "aliases": [
+        "А.И. Кравцов"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Директор департамента"
+      ],
+      "department": "Департамент промышленности Югры"
+    },
+    {
+      "name": "Мирный Олег Тимурович",
+      "aliases": [
+        "О.Т. Мирный"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Заместитель директора"
+      ],
+      "department": "Департамент экономического развития Югры"
+    },
+    {
+      "name": "Добрый Станислав Рустамович",
+      "aliases": [
+        "С.Р. Добрый"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Начальник управления"
+      ],
+      "department": "Департамент недропользования и природных ресурсов Югры"
+    },
+    {
+      "name": "Лесной Артур Маратович",
+      "aliases": [
+        "А.М. Лесной"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Главный специалист"
+      ],
+      "department": "Департамент информационных технологий и цифрового развития Югры"
+    },
+    {
+      "name": "Ли Виктор Робертович",
+      "aliases": [
+        "В.Р. Ли"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Консультант"
+      ],
+      "department": "Департамент образования и науки Югры"
+    },
+    {
+      "name": "Ким Эльвира Георгиевна",
+      "aliases": [
+        "Э.Г. Ким"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Директор департамента"
+      ],
+      "department": "Департамент социального развития Югры"
+    },
+    {
+      "name": "Приёмная заместителя Губернатора по социальной политике",
+      "aliases": [
+        "Приёмная заместителя Губернатора по социальной политике"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Заместитель директора"
+      ],
+      "department": "Гостехнадзор Югры"
+    },
+    {
+      "name": "Приёмная директора Департамента промышленности",
+      "aliases": [
+        "Приёмная директора Департамента промышленности"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Начальник управления"
+      ],
+      "department": "Администрация Губернатора Югры"
+    },
+    {
+      "name": "Вершинин Леонид Аркадьевич",
+      "aliases": [
+        "Л.А. Вершинин"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Губернатор"
+      ],
+      "department": "Правительство Югры"
+    },
+    {
+      "name": "Рябинин Всеволод Ильич",
+      "aliases": [
+        "В.И. Рябинин"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Прокурор округа"
+      ],
+      "department": "Прокуратура Югры"
+    },
+    {
+      "name": "Саломатин Руслан Вадимович",
+      "aliases": [
+        "Р.В. Саломатин"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Председатель Думы"
+      ],
+      "department": "Дума Югры"
+    },
+    {
+      "name": "Златоусова Тамара Борисовна",
+      "aliases": [
+        "Т.Б. Златоусова"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Глава города Нефтеюганска"
+      ],
+      "department": "Администрация Нефтеюганска"
+    },
+    {
+      "name": "Тихомиров Глеб Олегович",
+      "aliases": [
+        "Г.О. Тихомиров"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Глава города Сургута"
+      ],
+      "department": "Администрация Сургута"
+    },
+    {
+      "name": "Бочаров Игнат Семёнович",
+      "aliases": [
+        "И.С. Бочаров"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Глава Сургутского района"
+      ],
+      "department": "Администрация Сургутского района"
+    },
+    {
+      "name": "Курбатов Эльдар Маратович",
+      "aliases": [
+        "Э.М. Курбатов"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Начальник отдела"
+      ],
+      "department": "ОМВД России по Нефтеюганскому району"
+    },
+    {
+      "name": "Дроздов Артур Евгеньевич",
+      "aliases": [
+        "А.Е. Дроздов"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Начальник отдела"
+      ],
+      "department": "ОМВД России по г. Нефтеюганску"
+    },
+    {
+      "name": "Пантелеева Оксана Игоревна",
+      "aliases": [
+        "О.И. Пантелеева"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Директор школы"
+      ],
+      "department": "МБОУ СОШ № 3"
+    },
+    {
+      "name": "Дьяконов Мирон Павлович",
+      "aliases": [
+        "М.П. Дьяконов"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Директор школы"
+      ],
+      "department": "МБОУ СОШ № 8"
+    },
+    {
+      "name": "Мартемьянова Лидия Фёдоровна",
+      "aliases": [
+        "Л.Ф. Мартемьянова"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Начальник управления"
+      ],
+      "department": "Управление образования Сургутского района"
+    },
+    {
+      "name": "Лаврентьев Игорь Святославович",
+      "aliases": [
+        "И.С. Лаврентьев"
+      ],
+      "source": "fake_reference_catalog.sql",
+      "roles": [
+        "Председатель комитета"
+      ],
+      "department": "КУМИ Нефтеюганска"
+    }
+  ],
+  "Топоним": [
+    {
+      "name": "Ханты-Мансийский автономный округ – Югра",
+      "aliases": [
+        "Ханты-Мансийский автономный округ – Югра"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Ханты-Мансийский автономный округ",
+      "aliases": [
+        "Ханты-Мансийский автономный округ"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Югра",
+      "aliases": [
+        "Югра"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Ханты-Мансийск",
+      "aliases": [
+        "Ханты-Мансийск"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Сургут",
+      "aliases": [
+        "Сургут"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Нижневартовск",
+      "aliases": [
+        "Нижневартовск"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Нефтеюганск",
+      "aliases": [
+        "Нефтеюганск"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Верхние Нарыкары",
+      "aliases": [
+        "Верхние Нарыкары"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Нижние Нарыкары",
+      "aliases": [
+        "Нижние Нарыкары"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Большой Атлым",
+      "aliases": [
+        "Большой Атлым"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Малый Атлым",
+      "aliases": [
+        "Малый Атлым"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Луговской",
+      "aliases": [
+        "Луговской"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Горный",
+      "aliases": [
+        "Горный"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Горноправдинск",
+      "aliases": [
+        "Горноправдинск"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Приполярный",
+      "aliases": [
+        "Приполярный"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Кедровый",
+      "aliases": [
+        "Кедровый"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Каменное",
+      "aliases": [
+        "Каменное"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Сосновка",
+      "aliases": [
+        "Сосновка"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Сорум",
+      "aliases": [
+        "Сорум"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Сосьва",
+      "aliases": [
+        "Сосьва"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Сергино",
+      "aliases": [
+        "Сергино"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Зайцева Речка",
+      "aliases": [
+        "Зайцева Речка"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Большой Камень",
+      "aliases": [
+        "Большой Камень"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Высокий Мыс",
+      "aliases": [
+        "Высокий Мыс"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Старый Катыш",
+      "aliases": [
+        "Старый Катыш"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Долгое Плесо",
+      "aliases": [
+        "Долгое Плесо"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Белый Яр",
+      "aliases": [
+        "Белый Яр"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Сосновый Бор",
+      "aliases": [
+        "Сосновый Бор"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Юганская Обь",
+      "aliases": [
+        "Юганская Обь"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Усть-Юган",
+      "aliases": [
+        "Усть-Юган"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Куть-Ях",
+      "aliases": [
+        "Куть-Ях"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Салым",
+      "aliases": [
+        "Салым"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Ванзетур",
+      "aliases": [
+        "Ванзетур"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Берёзово",
+      "aliases": [
+        "Берёзово"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Лыхма",
+      "aliases": [
+        "Лыхма"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Саранпауль",
+      "aliases": [
+        "Саранпауль"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Ларьяк",
+      "aliases": [
+        "Ларьяк"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Теги",
+      "aliases": [
+        "Теги"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Казым",
+      "aliases": [
+        "Казым"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Фёдоровский",
+      "aliases": [
+        "Фёдоровский"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Белоярский район",
+      "aliases": [
+        "Белоярский район"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Кондинский район",
+      "aliases": [
+        "Кондинский район"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Нефтеюганский район",
+      "aliases": [
+        "Нефтеюганский район"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Сургутский район",
+      "aliases": [
+        "Сургутский район"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Ханты-Мансийский район",
+      "aliases": [
+        "Ханты-Мансийский район"
+      ],
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "г.п. Белоярский",
+      "aliases": [
+        "Белоярский"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Верхнеказымский",
+      "aliases": [
+        "Верхнеказымский"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Казым",
+      "aliases": [
+        "Казым"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Нумто",
+      "aliases": [
+        "Нумто"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Юильск",
+      "aliases": [
+        "Юильск"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Лыхма",
+      "aliases": [
+        "Лыхма"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Лыхма",
+      "aliases": [
+        "Лыхма"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Полноват",
+      "aliases": [
+        "Полноват"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Полноват",
+      "aliases": [
+        "Полноват"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Пашторы",
+      "aliases": [
+        "Пашторы"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Ванзеват",
+      "aliases": [
+        "Ванзеват"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Тугияны",
+      "aliases": [
+        "Тугияны"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Сорум",
+      "aliases": [
+        "Сорум"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Сорум",
+      "aliases": [
+        "Сорум"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Сосновка",
+      "aliases": [
+        "Сосновка"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Сосновка",
+      "aliases": [
+        "Сосновка"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "г.п. Березово",
+      "aliases": [
+        "Березово"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п.г.т. Березово",
+      "aliases": [
+        "Березово"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Устрем",
+      "aliases": [
+        "Устрем"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Деминская",
+      "aliases": [
+        "Деминская"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Пугоры",
+      "aliases": [
+        "Пугоры"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Шайтанка",
+      "aliases": [
+        "Шайтанка"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Теги",
+      "aliases": [
+        "Теги"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "г.п. Игрим",
+      "aliases": [
+        "Игрим"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п.г.т. Игрим",
+      "aliases": [
+        "Игрим"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Ванзетур",
+      "aliases": [
+        "Ванзетур"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Анеева",
+      "aliases": [
+        "Анеева"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Саранпауль",
+      "aliases": [
+        "Саранпауль"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Саранпауль",
+      "aliases": [
+        "Саранпауль"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Сосьва",
+      "aliases": [
+        "Сосьва"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Ломбовож",
+      "aliases": [
+        "Ломбовож"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Щекурья",
+      "aliases": [
+        "Щекурья"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Ясунт",
+      "aliases": [
+        "Ясунт"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Верхненильдина",
+      "aliases": [
+        "Верхненильдина"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Кимкьясуй",
+      "aliases": [
+        "Кимкьясуй"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Сартынья",
+      "aliases": [
+        "Сартынья"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Хурумпауль",
+      "aliases": [
+        "Хурумпауль"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Приполярный",
+      "aliases": [
+        "Приполярный"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Приполярный",
+      "aliases": [
+        "Приполярный"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Светлый",
+      "aliases": [
+        "Светлый"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Светлый",
+      "aliases": [
+        "Светлый"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Хулимсунт",
+      "aliases": [
+        "Хулимсунт"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Хулимсунт",
+      "aliases": [
+        "Хулимсунт"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Няксимволь",
+      "aliases": [
+        "Няксимволь"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Нерохи",
+      "aliases": [
+        "Нерохи"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Усть-Манья",
+      "aliases": [
+        "Усть-Манья"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "г.п. Кондинское",
+      "aliases": [
+        "Кондинское"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п.г.т. Кондинское",
+      "aliases": [
+        "Кондинское"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Ильичевка",
+      "aliases": [
+        "Ильичевка"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Никулкина",
+      "aliases": [
+        "Никулкина"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Старый Катыш",
+      "aliases": [
+        "Старый Катыш"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "г.п. Куминский",
+      "aliases": [
+        "Куминский"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п.г.т. Куминский",
+      "aliases": [
+        "Куминский"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "г.п. Луговой",
+      "aliases": [
+        "Луговой"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п.г.т. Луговой",
+      "aliases": [
+        "Луговой"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "г.п. Междуреченский",
+      "aliases": [
+        "Междуреченский"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п.г.т. Междуреченский",
+      "aliases": [
+        "Междуреченский"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "г.п. Мортка",
+      "aliases": [
+        "Мортка"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п.г.т. Мортка",
+      "aliases": [
+        "Мортка"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Юмас",
+      "aliases": [
+        "Юмас"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Ямки",
+      "aliases": [
+        "Ямки"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Сотник",
+      "aliases": [
+        "Сотник"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Леуши",
+      "aliases": [
+        "Леуши"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Леуши",
+      "aliases": [
+        "Леуши"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Дальний",
+      "aliases": [
+        "Дальний"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Лиственичный",
+      "aliases": [
+        "Лиственичный"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Ягодный",
+      "aliases": [
+        "Ягодный"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Мулымья",
+      "aliases": [
+        "Мулымья"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Мулымья",
+      "aliases": [
+        "Мулымья"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Чантырья",
+      "aliases": [
+        "Чантырья"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Назарово",
+      "aliases": [
+        "Назарово"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Шаим",
+      "aliases": [
+        "Шаим"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Супра",
+      "aliases": [
+        "Супра"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Ушья",
+      "aliases": [
+        "Ушья"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Шугур",
+      "aliases": [
+        "Шугур"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Шугур",
+      "aliases": [
+        "Шугур"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Карым",
+      "aliases": [
+        "Карым"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Болчары",
+      "aliases": [
+        "Болчары"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Болчары",
+      "aliases": [
+        "Болчары"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Кама",
+      "aliases": [
+        "Кама"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Алтай",
+      "aliases": [
+        "Алтай"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Половинка",
+      "aliases": [
+        "Половинка"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Половинка",
+      "aliases": [
+        "Половинка"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "г.п. Пойковский",
+      "aliases": [
+        "Пойковский"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п.г.т. Пойковский",
+      "aliases": [
+        "Пойковский"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Салым",
+      "aliases": [
+        "Салым"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Салым",
+      "aliases": [
+        "Салым"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Сивыс-Ях",
+      "aliases": [
+        "Сивыс-Ях"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Сентябрьский",
+      "aliases": [
+        "Сентябрьский"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Сентябрьский",
+      "aliases": [
+        "Сентябрьский"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Каркатевы",
+      "aliases": [
+        "Каркатевы"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Каркатевы",
+      "aliases": [
+        "Каркатевы"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Куть-Ях",
+      "aliases": [
+        "Куть-Ях"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Куть-Ях",
+      "aliases": [
+        "Куть-Ях"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Лемпино",
+      "aliases": [
+        "Лемпино"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Лемпино",
+      "aliases": [
+        "Лемпино"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Усть-Юган",
+      "aliases": [
+        "Усть-Юган"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Усть-Юган",
+      "aliases": [
+        "Усть-Юган"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Юганская Обь",
+      "aliases": [
+        "Юганская Обь"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Сингапай",
+      "aliases": [
+        "Сингапай"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Чеускино",
+      "aliases": [
+        "Чеускино"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Сингапай",
+      "aliases": [
+        "Сингапай"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "г.п. Излучинск",
+      "aliases": [
+        "Излучинск"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п.г.т. Излучинск",
+      "aliases": [
+        "Излучинск"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Пасол",
+      "aliases": [
+        "Пасол"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Соснина",
+      "aliases": [
+        "Соснина"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Большетархово",
+      "aliases": [
+        "Большетархово"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "г.п. Новоаганск",
+      "aliases": [
+        "Новоаганск"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п.г.т. Новоаганск",
+      "aliases": [
+        "Новоаганск"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Варьеган",
+      "aliases": [
+        "Варьеган"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Аган",
+      "aliases": [
+        "Аган"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Аган",
+      "aliases": [
+        "Аган"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Ларьяк",
+      "aliases": [
+        "Ларьяк"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Ларьяк",
+      "aliases": [
+        "Ларьяк"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Корлики",
+      "aliases": [
+        "Корлики"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Большой Ларьяк",
+      "aliases": [
+        "Большой Ларьяк"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Сосновый Бор",
+      "aliases": [
+        "Сосновый Бор"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Чехломей",
+      "aliases": [
+        "Чехломей"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Ваховск",
+      "aliases": [
+        "Ваховск"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Ваховск",
+      "aliases": [
+        "Ваховск"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Охтеурье",
+      "aliases": [
+        "Охтеурье"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Покур",
+      "aliases": [
+        "Покур"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Покур",
+      "aliases": [
+        "Покур"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Вата",
+      "aliases": [
+        "Вата"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Вата",
+      "aliases": [
+        "Вата"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Зайцева Речка",
+      "aliases": [
+        "Зайцева Речка"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Зайцева Речка",
+      "aliases": [
+        "Зайцева Речка"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Былино",
+      "aliases": [
+        "Былино"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Вампугол",
+      "aliases": [
+        "Вампугол"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "г.п. Октябрьское",
+      "aliases": [
+        "Октябрьское"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п.г.т. Октябрьское",
+      "aliases": [
+        "Октябрьское"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Большой Камень",
+      "aliases": [
+        "Большой Камень"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Кормужиханка",
+      "aliases": [
+        "Кормужиханка"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "г.п. Андра",
+      "aliases": [
+        "Андра"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п.г.т. Андра",
+      "aliases": [
+        "Андра"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "г.п. Приобье",
+      "aliases": [
+        "Приобье"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п.г.т. Приобье",
+      "aliases": [
+        "Приобье"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "г.п. Талинка",
+      "aliases": [
+        "Талинка"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п.г.т. Талинка",
+      "aliases": [
+        "Талинка"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Карымкары",
+      "aliases": [
+        "Карымкары"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Карымкары",
+      "aliases": [
+        "Карымкары"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Горнореченск",
+      "aliases": [
+        "Горнореченск"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Малый Атлым",
+      "aliases": [
+        "Малый Атлым"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Малый Атлым",
+      "aliases": [
+        "Малый Атлым"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Большие Леуши",
+      "aliases": [
+        "Большие Леуши"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Заречный",
+      "aliases": [
+        "Заречный"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Комсомольский",
+      "aliases": [
+        "Комсомольский"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Большой Атлым",
+      "aliases": [
+        "Большой Атлым"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Сергино",
+      "aliases": [
+        "Сергино"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Сергино",
+      "aliases": [
+        "Сергино"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Шеркалы",
+      "aliases": [
+        "Шеркалы"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Шеркалы",
+      "aliases": [
+        "Шеркалы"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Каменное",
+      "aliases": [
+        "Каменное"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Каменное",
+      "aliases": [
+        "Каменное"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Пальяново",
+      "aliases": [
+        "Пальяново"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Унъюган",
+      "aliases": [
+        "Унъюган"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Унъюган",
+      "aliases": [
+        "Унъюган"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Перегребное",
+      "aliases": [
+        "Перегребное"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Перегребное",
+      "aliases": [
+        "Перегребное"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Чемаши",
+      "aliases": [
+        "Чемаши"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Нижние Нарыкары",
+      "aliases": [
+        "Нижние Нарыкары"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Верхние Нарыкары",
+      "aliases": [
+        "Верхние Нарыкары"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "г.п. Советский",
+      "aliases": [
+        "Советский"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "г. Советский",
+      "aliases": [
+        "Советский"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "г.п. Пионерский",
+      "aliases": [
+        "Пионерский"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п.г.т. Пионерский",
+      "aliases": [
+        "Пионерский"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "г.п. Малиновский",
+      "aliases": [
+        "Малиновский"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п.г.т. Малиновский",
+      "aliases": [
+        "Малиновский"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Юбилейный",
+      "aliases": [
+        "Юбилейный"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "г.п. Агириш",
+      "aliases": [
+        "Агириш"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п.г.т. Агириш",
+      "aliases": [
+        "Агириш"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "г.п. Коммунистический",
+      "aliases": [
+        "Коммунистический"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п.г.т. Коммунистический",
+      "aliases": [
+        "Коммунистический"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "г.п. Таежный",
+      "aliases": [
+        "Таежный"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п.г.т. Таежный",
+      "aliases": [
+        "Таежный"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "г.п. Зеленоборск",
+      "aliases": [
+        "Зеленоборск"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п.г.т. Зеленоборск",
+      "aliases": [
+        "Зеленоборск"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Алябьевский",
+      "aliases": [
+        "Алябьевский"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Алябьевский",
+      "aliases": [
+        "Алябьевский"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "г.п. Белый Яр",
+      "aliases": [
+        "Белый Яр"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п.г.т. Белый Яр",
+      "aliases": [
+        "Белый Яр"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "г.п. Барсово",
+      "aliases": [
+        "Барсово"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п.г.т. Барсово",
+      "aliases": [
+        "Барсово"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "г.п. Федоровский",
+      "aliases": [
+        "Федоровский"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п.г.т. Федоровский",
+      "aliases": [
+        "Федоровский"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "г.п. Лянтор",
+      "aliases": [
+        "Лянтор"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "г. Лянтор",
+      "aliases": [
+        "Лянтор"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Солнечный",
+      "aliases": [
+        "Солнечный"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Солнечный",
+      "aliases": [
+        "Солнечный"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Сайгатина",
+      "aliases": [
+        "Сайгатина"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Локосово",
+      "aliases": [
+        "Локосово"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Локосово",
+      "aliases": [
+        "Локосово"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Верхне-Мысовая",
+      "aliases": [
+        "Верхне-Мысовая"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Русскинская",
+      "aliases": [
+        "Русскинская"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Русскинская",
+      "aliases": [
+        "Русскинская"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Сытомино",
+      "aliases": [
+        "Сытомино"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Сытомино",
+      "aliases": [
+        "Сытомино"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Горный",
+      "aliases": [
+        "Горный"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Нижнесортымский",
+      "aliases": [
+        "Нижнесортымский"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Нижнесортымский",
+      "aliases": [
+        "Нижнесортымский"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Лямина",
+      "aliases": [
+        "Лямина"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Лямина",
+      "aliases": [
+        "Лямина"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Песчаный",
+      "aliases": [
+        "Песчаный"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Тундрино",
+      "aliases": [
+        "Тундрино"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Высокий Мыс",
+      "aliases": [
+        "Высокий Мыс"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Тундрино",
+      "aliases": [
+        "Тундрино"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Угут",
+      "aliases": [
+        "Угут"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Угут",
+      "aliases": [
+        "Угут"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Малоюганский",
+      "aliases": [
+        "Малоюганский"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Каюкова",
+      "aliases": [
+        "Каюкова"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Таурова",
+      "aliases": [
+        "Таурова"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Тайлакова",
+      "aliases": [
+        "Тайлакова"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Ульт-Ягун",
+      "aliases": [
+        "Ульт-Ягун"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Ульт-Ягун",
+      "aliases": [
+        "Ульт-Ягун"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Тром-Аган",
+      "aliases": [
+        "Тром-Аган"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Юган",
+      "aliases": [
+        "Юган"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Горноправдинск",
+      "aliases": [
+        "Горноправдинск"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Горноправдинск",
+      "aliases": [
+        "Горноправдинск"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Бобровский",
+      "aliases": [
+        "Бобровский"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Лугофилинская",
+      "aliases": [
+        "Лугофилинская"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Цингалы",
+      "aliases": [
+        "Цингалы"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Цингалы",
+      "aliases": [
+        "Цингалы"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Чембакчина",
+      "aliases": [
+        "Чембакчина"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Кедровый",
+      "aliases": [
+        "Кедровый"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Кедровый",
+      "aliases": [
+        "Кедровый"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Елизарово",
+      "aliases": [
+        "Елизарово"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Красноленинский",
+      "aliases": [
+        "Красноленинский"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Красноленинский",
+      "aliases": [
+        "Красноленинский"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Урманный",
+      "aliases": [
+        "Урманный"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Луговской",
+      "aliases": [
+        "Луговской"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Луговской",
+      "aliases": [
+        "Луговской"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Белогорье",
+      "aliases": [
+        "Белогорье"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Кирпичный",
+      "aliases": [
+        "Кирпичный"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Троица",
+      "aliases": [
+        "Троица"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Ягурьях",
+      "aliases": [
+        "Ягурьях"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Согом",
+      "aliases": [
+        "Согом"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Согом",
+      "aliases": [
+        "Согом"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Нялинское",
+      "aliases": [
+        "Нялинское"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Нялина",
+      "aliases": [
+        "Нялина"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Нялинское",
+      "aliases": [
+        "Нялинское"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Пырьях",
+      "aliases": [
+        "Пырьях"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Кышик",
+      "aliases": [
+        "Кышик"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Кышик",
+      "aliases": [
+        "Кышик"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Селиярово",
+      "aliases": [
+        "Селиярово"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Селиярово",
+      "aliases": [
+        "Селиярово"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Сибирский",
+      "aliases": [
+        "Сибирский"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Сибирский",
+      "aliases": [
+        "Сибирский"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Реполово",
+      "aliases": [
+        "Реполово"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Батово",
+      "aliases": [
+        "Батово"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Выкатной",
+      "aliases": [
+        "Выкатной"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Выкатной",
+      "aliases": [
+        "Выкатной"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Тюли",
+      "aliases": [
+        "Тюли"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с.п. Шапша",
+      "aliases": [
+        "Шапша"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Шапша",
+      "aliases": [
+        "Шапша"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Ярки",
+      "aliases": [
+        "Ярки"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "с. Зенково",
+      "aliases": [
+        "Зенково"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "д. Долгое Плесо",
+      "aliases": [
+        "Долгое Плесо"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "г. Когалым",
+      "aliases": [
+        "Когалым"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п. Ортьягун",
+      "aliases": [
+        "Ортьягун"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "г. Лангепас",
+      "aliases": [
+        "Лангепас"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "г. Нефтеюганск",
+      "aliases": [
+        "Нефтеюганск"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "г. Пыть-Ях",
+      "aliases": [
+        "Пыть-Ях"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "г. Югорск",
+      "aliases": [
+        "Югорск"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "г. Мегион",
+      "aliases": [
+        "Мегион"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "п.г.т. Высокий",
+      "aliases": [
+        "Высокий"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "г. Нижневартовск",
+      "aliases": [
+        "Нижневартовск"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "г. Нягань",
+      "aliases": [
+        "Нягань"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "г. Покачи",
+      "aliases": [
+        "Покачи"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "г. Радужный",
+      "aliases": [
+        "Радужный"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "г. Сургут",
+      "aliases": [
+        "Сургут"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "г. Урай",
+      "aliases": [
+        "Урай"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "г. Ханты-Мансийск",
+      "aliases": [
+        "Ханты-Мансийск"
+      ],
+      "source": "terms.py"
+    },
+    {
+      "name": "ХМАО-Югра",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Белоярский район",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Березовский район",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Кондинский район",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Нефтеюганский район",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Нижневартовский район",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Октябрьский район",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Советский район",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Сургутский район",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Ханты-Мансийский район",
+      "aliases": [],
+      "source": "terms.py"
+    }
+  ],
+  "Организация": [
+    {
+      "name": "Департамент здравоохранения Ханты-Мансийского автономного округа – Югры",
+      "aliases": [
+        "Депздрав Югры",
+        "ДЗ",
+        "Депздрав"
+      ],
+      "manager": "Колосов Денис Игоревич",
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Департамент образования и науки Ханты-Мансийского автономного округа – Югры",
+      "aliases": [
+        "Депобразования и науки Югры",
+        "Депобр"
+      ],
+      "manager": "Мельникова Марина Андреевна",
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Департамент социального развития Ханты-Мансийского автономного округа – Югры",
+      "aliases": [
+        "Депсоц",
+        "ДСР",
+        "Депсоц"
+      ],
+      "manager": "Тарасевич Глеб Матвеевич",
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Департамент физической культуры и спорта Ханты-Мансийского автономного округа – Югры",
+      "aliases": [
+        "Депспорта Югры",
+        "Депспорта"
+      ],
+      "manager": "Сорока Тарас Петрович",
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Департамент промышленности Ханты-Мансийского автономного округа – Югры",
+      "aliases": [
+        "Деппромышленности Югры",
+        "Деппром"
+      ],
+      "manager": "Новикова Светлана Борисовна",
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Департамент информационных технологий и цифрового развития Ханты-Мансийского автономного округа – Югры",
+      "aliases": [
+        "Депинформтехнологий Югры",
+        "ДИТ",
+        "Депит"
+      ],
+      "manager": "Петрушин Юрий Валерьевич",
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Департамент недропользования и природных ресурсов Ханты-Мансийского автономного округа – Югры",
+      "aliases": [
+        "Депнедра и природных ресурсов Югры",
+        "Депнедра"
+      ],
+      "manager": "Ярсомова Надежда Петровна",
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Департамент культуры Ханты-Мансийского автономного округа – Югры",
+      "aliases": [
+        "Депкультуры Югры",
+        "Депкульт"
+      ],
+      "manager": "Воронцова Екатерина Сергеевна",
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Служба государственной охраны объектов культурного наследия Ханты-Мансийского автономного округа – Югры",
+      "aliases": [
+        "Госкультохрана Югры",
+        "Госкультохрана"
+      ],
+      "manager": "Лисицына Вера Анатольевна",
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Департамент экономического развития Ханты-Мансийского автономного округа – Югры",
+      "aliases": [
+        "Депэкономики Югры",
+        "ДЭР",
+        "Депэкономики"
+      ],
+      "manager": "Озерская Елена Вадимовна",
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Департамент дорожного хозяйства и транспорта Ханты-Мансийского автономного округа – Югры",
+      "aliases": [
+        "Депдорхоз и транспорта Югры",
+        "Депдорхоз"
+      ],
+      "manager": "Заречинский Виктор Станиславович",
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Служба жилищного и строительного надзора Ханты-Мансийского автономного округа – Югры",
+      "aliases": [
+        "Жилстройнадзор Югры",
+        "Жилстройнадзор"
+      ],
+      "manager": "Чернявский Константин Аркадьевич",
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Служба государственного надзора за техническим состоянием самоходных машин и других видов техники Ханты-Мансийского автономного округа – Югры",
+      "aliases": [
+        "Гостехнадзор Югры",
+        "Гостехнадзор"
+      ],
+      "manager": "Бережной Семён Афанасьевич",
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Региональная служба по тарифам Ханты-Мансийского автономного округа – Югры",
+      "aliases": [
+        "РСТ Югры",
+        "РСТ",
+        "Тарифслужба"
+      ],
+      "manager": "Сединых Павел Дмитриевич",
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Ветеринарная служба Ханты-Мансийского автономного округа – Югры",
+      "aliases": [
+        "Ветслужба Югры",
+        "Ветслужба"
+      ],
+      "manager": "Дубовенко Алла Григорьевна",
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Бюджетное учреждение «Окружной центр информационно-коммуникационных технологий»",
+      "aliases": [
+        "БУ ИКТ",
+        "ИКТ",
+        "Центр ИКТ"
+      ],
+      "manager": "Шульц Денис Рудольфович",
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Автономная некоммерческая организация «Беспилотные системы Югры»",
+      "aliases": [
+        "АНО БСЮ",
+        "БСЮ",
+        "Беспилотные системы"
+      ],
+      "manager": "Вейс Анна Эдуардовна",
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Автономное учреждение Югорский научно-исследовательский институт информационных технологий",
+      "aliases": [
+        "ЮНИИИТ",
+        "ЮНИИИТ",
+        "Югорский институт"
+      ],
+      "manager": "Хазиахметов Рамиль Рашидович",
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Автономная некоммерческая организация «Цифровой полигон»",
+      "aliases": [
+        "АНО Цифровой полигон",
+        "Цифровой полигон"
+      ],
+      "manager": "Цыбульский Игорь Янович",
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Казённое учреждение «Управление автомобильных дорог Югры»",
+      "aliases": [
+        "КУ УАД",
+        "УАД",
+        "Управление дорог"
+      ],
+      "manager": "Громов Антон Сергеевич",
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Югорский государственный университет",
+      "aliases": [
+        "ЮГУ",
+        "ЮГУ",
+        "Югорский университет"
+      ],
+      "manager": "Кравцов Алексей Иванович",
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Бюджетное учреждение Ханты-Мансийского автономного округа – Югры «Окружная клиническая больница»",
+      "aliases": [
+        "Окружная больница",
+        "ОКБ",
+        "Окружная больница"
+      ],
+      "manager": "Мирный Олег Тимурович",
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Администрация Губернатора Ханты-Мансийского автономного округа – Югры",
+      "aliases": [
+        "Администрация Губернатора",
+        "АГ",
+        "Администрация губернатора"
+      ],
+      "manager": "Ли Виктор Робертович",
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Правительство Ханты-Мансийского автономного округа – Югры",
+      "aliases": [
+        "Правительство Югры",
+        "Правительство",
+        "Правительство округа"
+      ],
+      "manager": "Вершинин Леонид Аркадьевич",
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Прокуратура Ханты-Мансийского автономного округа – Югры",
+      "aliases": [
+        "Прокуратура Югры",
+        "Окружная прокуратура",
+        "Прокуратура округа"
+      ],
+      "manager": "Рябинин Всеволод Ильич",
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Дума Ханты-Мансийского автономного округа – Югры",
+      "aliases": [
+        "Дума Югры",
+        "Окружная Дума",
+        "Дума округа"
+      ],
+      "manager": "Саломатин Руслан Вадимович",
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Отдел Министерства внутренних дел Российской Федерации по Нефтеюганскому району",
+      "aliases": [
+        "ОМВД России по Нефтеюганскому району",
+        "ОМВД",
+        "Отдел полиции Нефтеюганского района"
+      ],
+      "manager": "Курбатов Эльдар Маратович",
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Отдел Министерства внутренних дел Российской Федерации по городу Нефтеюганску",
+      "aliases": [
+        "ОМВД России по г. Нефтеюганску",
+        "ОМВД Нефтеюганска",
+        "Отдел полиции Нефтеюганска"
+      ],
+      "manager": "Дроздов Артур Евгеньевич",
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Администрация города Нефтеюганска",
+      "aliases": [
+        "Администрация Нефтеюганска",
+        "Горадминистрация Нефтеюганска"
+      ],
+      "manager": "Златоусова Тамара Борисовна",
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Администрация города Сургута",
+      "aliases": [
+        "Администрация Сургута",
+        "Горадминистрация Сургута"
+      ],
+      "manager": "Тихомиров Глеб Олегович",
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Администрация Сургутского района",
+      "aliases": [
+        "Администрация Сургутского района",
+        "Райадминистрация Сургутского района"
+      ],
+      "manager": "Бочаров Игнат Семёнович",
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Управление образования администрации Сургутского района",
+      "aliases": [
+        "Управление образования Сургутского района",
+        "УО Сургутского района",
+        "Райуправление образования"
+      ],
+      "manager": "Мартемьянова Лидия Фёдоровна",
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Комитет по управлению муниципальным имуществом города Нефтеюганска",
+      "aliases": [
+        "КУМИ Нефтеюганска",
+        "КУМИ",
+        "Комитет по имуществу"
+      ],
+      "manager": "Лаврентьев Игорь Святославович",
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Муниципальное бюджетное общеобразовательное учреждение «Средняя общеобразовательная школа № 3»",
+      "aliases": [
+        "МБОУ СОШ № 3",
+        "СОШ №3",
+        "Школа №3"
+      ],
+      "manager": "Пантелеева Оксана Игоревна",
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Муниципальное бюджетное общеобразовательное учреждение «Средняя общеобразовательная школа № 8»",
+      "aliases": [
+        "МБОУ СОШ № 8",
+        "СОШ №8",
+        "Школа №8"
+      ],
+      "manager": "Дьяконов Мирон Павлович",
+      "source": "fake_reference_catalog.sql"
+    },
+    {
+      "name": "Департамент административного обеспечения",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Департамент внутренней политики",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Департамент государственного заказа",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Департамент государственной гражданской службы, кадровой политики и профилакции коррупции",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Департамент региональной безопасности",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Департамент дорожного хозяйства и транспорта",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Департамент жилищно-коммунального комплекса и энергетики",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Департамент здравоохранения",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Департамент информационных технологий и цифрового развития",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Департамент культуры",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Департамент образования и науки",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Департамент молодежной политики, гражданских инициатив и внешних связей",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Департамент недропользования и природных ресурсов",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Департамент по управлению государственным имуществом",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Департамент экономического развития",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Департамент социального развития",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Департамент труда и занятости населения",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Департамент физической культуры и спорта",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Департамент финансов",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Департамент промышленности",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Ветеринарная служба",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Региональная служба по тарифам",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Служба государственного надзора за техническим состоянием самоходных машин и других видов техники",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Служба государственной охраны объектов культурного наследия",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Служба жилищного и строительного надзора",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Служба контроля",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Служба по делам архивов",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Служба по контролю и надзору в сфере охраны окружающей среды, объектов животного мира и лесных отношений",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Бюджетное учреждение «Окружной центр информационно-коммуникационных технологий»",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Автономное учреждение Югорский научно-исследовательский институт информационных технологий",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Автономная некоммерческая организация «Цифровой полигон»",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Автономная некоммерческая организация «Беспилотные системы Югры»",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Автономное учреждение дополнительного профессионального образования Ханты-Мансийского автономного округа – Югры «Институт развития образования»",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Депполитики Югры",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Депгосзаказа Югры",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Депгосслужбы",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Депбезопасности Югры",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Депдорхоз и транспорта Югры",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Депжкк и энергетики Югры",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Депздрав Югры",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Депит",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Депкультуры Югры",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Депобразования и науки Югры",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Департамент молодежной политики",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Депнедра и природных ресурсов Югры",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Депимущества Югры",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Депэкономики Югры",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Депсоц",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Дептруда и занятости югры",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Депспорта Югры",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Депфин Югры",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Деппромышленности Югры",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Ветслужба Югры",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "РСТ",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Гостехнадзор Югры",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Госкультохрана Югры",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Жилстройнадзор Югры",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Юграконтроль",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Архивная служба Югры",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Природнадзор Югры",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "БУ ИКТ",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "ЮНИИИТ",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "АНО цифровой полигон",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "АНО беспилотные системы Югры",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "АУ Институт развития образования",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "ДВП",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "ДГЗ",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "ДГГС",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Депдорхоз",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Депжкх",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "ДЗ",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Депинформтехнологий Югры",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "ДИТ",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Депкульт",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Депобр",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Депмолодёжи",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Депнедра",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Дуги",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "ДЭР",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "ДСР",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Дептруд",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Депспорта",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Депфин",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Деппром",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Ветслужба",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Гостехнадзор",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Госкультохрана",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Жилстройнадзор",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "Природнадзор",
+      "aliases": [],
+      "source": "terms.py"
+    },
+    {
+      "name": "ИКТ",
+      "aliases": [],
+      "source": "terms.py"
+    }
+  ],
+  "sources": {
+    "fake_reference_catalog.sql": "9baf447460f755cb0249d895f8cb516d0e66d1ddfdac23ff5371eea36f0ed84e",
+    "terms.py": "cbdd21cdb45c9f6fb8671ca4e82b711395b298b6a6c5efe4fb18085feb118d05"
+  }
+}
