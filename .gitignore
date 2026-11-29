@@ -25,3 +25,7 @@ outputs/
 # Системные файлы
 Thumbs.db
 .DS_Store
+
+# Локальные настройки Impeccable
+.impeccable/config.local.json
+/.agents/skills/impeccable/scripts/bin/

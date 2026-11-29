@@ -9,3 +9,4 @@
 *.cmd text eol=crlf
 *.docx binary
 *.pdf binary
+.agents/skills/impeccable/scripts/impeccable text eol=lf
