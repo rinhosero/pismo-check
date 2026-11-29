@@ -186,6 +186,13 @@ function positionIssue(){
   popup.style.left=left+'px';
   popup.style.top=Math.max(12,top)+'px';
 }
+function displayReason(reason){
+  const text=reason
+    .replace(/,\s*возможно\s*,\s*/giu,' ')
+    .replace(/(^|[\s,:;—–-])возможно(?=[\s,.;:!?]|$)[,\s]*/giu,'$1')
+    .trim();
+  return text.replace(/^[а-яё]/u,letter=>letter.toUpperCase());
+}
 function openIssue(){
   const popup=$('issue-popover');
   popup.replaceChildren();
@@ -199,7 +206,7 @@ function openIssue(){
   for(const issue of activeGroup.issues){
     const section=node('div','','issue-detail tone-'+tone(issue.category));
     section.append(node('h3',issue.category),node('p',issue.confidence),
-      node('p',issue.reason),node('p','Исходный фрагмент: '+(issue.original||'место вставки')));
+      node('p',displayReason(issue.reason)));
     if(canCorrect(issue)){
       const label=node('label','','replacement');
       const checkbox=document.createElement('input');
